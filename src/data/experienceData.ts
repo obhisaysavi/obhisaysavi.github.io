@@ -18,6 +18,38 @@ export type ExperienceData = {
 
 export const experiencesData: ExperienceData[] = [
   {
+    title: "797th LLC",
+    shortLabel: "797th",
+    monogram: "79",
+    accentBg: "bg-fuchsia-950 text-fuchsia-200 dark:bg-fuchsia-950 dark:text-fuchsia-200",
+    barClassName:
+      "border-[#a21caf] bg-[#a21caf] text-white hover:border-[#c026d3] hover:bg-[#c026d3]",
+    role: "Junior AI Engineer",
+    dates: "Dec 2026 – Present",
+    location: "Remote",
+    type: "Full-time",
+    description: `
+      Automation Workflows: Design, build and maintain automation workflows, scripts and AI-assisted tools to improve efficiency and reliability
+      AI Integration: Integrate AI models and APIs into existing processes; debug, document and improve automation systems
+    `,
+    tech: [
+      "Automation Workflows",
+      "AI-assisted Tools",
+      "AI Model Integration",
+      "APIs",
+      "Debugging & Documentation",
+    ],
+    metrics: [
+      { label: "Focus", value: "Automation" },
+      { label: "Domain", value: "AI Tools" },
+      { label: "Mode", value: "Remote" },
+      { label: "Term", value: "Dec–Present" },
+    ],
+    timelineStart: 90,
+    timelineEnd: 100,
+    timelineAlign: "end",
+  },
+  {
     title: "AirDawgLabs",
     shortLabel: "AirDawg",
     monogram: "AD",
@@ -47,8 +79,8 @@ export const experiencesData: ExperienceData[] = [
       { label: "Mode", value: "Remote" },
       { label: "Term", value: "Jul–Oct" },
     ],
-    timelineStart: 80,
-    timelineEnd: 100,
+    timelineStart: 72,
+    timelineEnd: 88,
     timelineAlign: "end",
   },
   {
@@ -80,8 +112,8 @@ export const experiencesData: ExperienceData[] = [
       { label: "Mode", value: "Remote" },
       { label: "Term", value: "Apr–May" },
     ],
-    timelineStart: 67,
-    timelineEnd: 78,
+    timelineStart: 60,
+    timelineEnd: 70,
     timelineAlign: "end",
   },
   {
@@ -96,10 +128,9 @@ export const experiencesData: ExperienceData[] = [
     location: "Remote",
     type: "Internship",
     description: `
-      Real-Time V2V Pipeline: Built a real-time Voice-to-Voice (V2V) AI system with sub-second latency, integrating Speech-to-Text, LLMs, and Text-to-Speech into one pipeline
-      Streaming API: Implemented a WebSocket-based streaming API for bidirectional audio/text communication and real-time response generation
-      Scalable Backend: Designed a scalable asynchronous backend with Redis-based session management and Dockerized deployment
-      Production Hardening: Hardened the system for production with authentication, DoS protection, memory optimization, and GPU acceleration
+      Real-Time V2V Pipeline: Built a real-time Voice-to-Voice (V2V) AI system with sub-second latency, chaining Speech-to-Text, LLM, and Text-to-Speech in one streaming pipeline
+      Streaming API: Implemented a WebSocket API for bidirectional audio and text on async FastAPI with Redis sessions and Docker
+      Production Hardening: Hardened it for production with authentication, DoS protection, memory optimization, and GPU inference
     `,
     tech: [
       "Python",
@@ -117,8 +148,8 @@ export const experiencesData: ExperienceData[] = [
       { label: "Sessions", value: "Redis" },
       { label: "Runtime", value: "GPU + Docker" },
     ],
-    timelineStart: 48,
-    timelineEnd: 63,
+    timelineStart: 42,
+    timelineEnd: 56,
     timelineAlign: "start",
   },
   {
@@ -150,8 +181,8 @@ export const experiencesData: ExperienceData[] = [
       { label: "Indicator", value: "Supertrend" },
       { label: "Term", value: "Nov–Feb" },
     ],
-    timelineStart: 43,
-    timelineEnd: 63,
+    timelineStart: 38,
+    timelineEnd: 56,
     timelineAlign: "start",
   },
   {
@@ -166,8 +197,8 @@ export const experiencesData: ExperienceData[] = [
     location: "West Bengal",
     type: "Internship",
     description: `
-      Production AI/ML: Developed and implemented production-ready AI/ML algorithms to enhance a web application's functionality, collaborating with UI/UX and development teams
-      Optimization & Docs: Conducted data analysis, preprocessing, and model optimization for performance and scalability; rapidly prototyped AI solutions and produced technical documentation
+      Production AI/ML: Developed production-ready AI/ML algorithms for a web application with UI/UX and development teams
+      Data & Optimization: Handled data analysis, preprocessing, and model optimization
     `,
     tech: [
       "Python",
@@ -183,7 +214,7 @@ export const experiencesData: ExperienceData[] = [
       { label: "Term", value: "Jan–Feb" },
     ],
     timelineStart: 0,
-    timelineEnd: 14,
+    timelineEnd: 10,
     timelineAlign: "start",
   },
 ];

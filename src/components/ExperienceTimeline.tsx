@@ -42,7 +42,7 @@ export function ExperienceTimeline({ onSelect }: ExperienceTimelineProps) {
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-4 top-[72px] z-0 grid grid-rows-5 gap-1"
+        className="pointer-events-none absolute inset-x-0 bottom-4 top-[72px] z-0 grid grid-rows-6 gap-1"
       >
         {experiencesData.map((item, idx) => (
           <span
@@ -61,7 +61,7 @@ export function ExperienceTimeline({ onSelect }: ExperienceTimelineProps) {
         <div dir="ltr" className="flex h-full w-full flex-col sm:w-[620px] 2xl:w-full">
           <div className="relative h-6 shrink-0 font-mono text-[9px] tracking-[0.08em] text-zinc-400 dark:text-zinc-600 sm:text-[10px]">
             <span className="absolute left-0">2025</span>
-            <span className="absolute left-[54%] -translate-x-1/2">2026</span>
+            <span className="absolute left-[50%] -translate-x-1/2">2026</span>
             <span className="absolute right-0 flex items-center gap-1 text-zinc-600 dark:text-zinc-400">
               <span className="size-1 rounded-full bg-orange-500" />
               NOW
@@ -69,13 +69,13 @@ export function ExperienceTimeline({ onSelect }: ExperienceTimelineProps) {
           </div>
 
           <div
-            className="relative grid min-h-0 flex-1 grid-rows-5 gap-1"
+            className="relative grid min-h-0 flex-1 grid-rows-6 gap-1"
             style={{
               backgroundImage:
                 "linear-gradient(to right, transparent 24.5%, rgba(113,113,122,0.07) 24.5%, rgba(113,113,122,0.07) 25%, transparent 25%, transparent 49.5%, rgba(113,113,122,0.07) 49.5%, rgba(113,113,122,0.07) 50%, transparent 50%, transparent 74.5%, rgba(113,113,122,0.07) 74.5%, rgba(113,113,122,0.07) 75%, transparent 75%)",
             }}
           >
-            {[0, 54].map((position) => (
+            {[0, 50].map((position) => (
               <span
                 key={position}
                 aria-hidden="true"
@@ -146,7 +146,7 @@ export function ExperienceTimeline({ onSelect }: ExperienceTimelineProps) {
       </div>
 
       <p className="sr-only">
-        Timeline spanning January 2025 to October 2026. Select a role to open its full details below.
+        Timeline spanning January 2025 to December 2026. Select a role to open its full details below.
       </p>
     </section>
   );
