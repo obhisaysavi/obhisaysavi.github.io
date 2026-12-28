@@ -22,7 +22,7 @@ interface SocialProfile {
 const socialProfiles: Record<string, SocialProfile> = {
   GitHub: {
     name: "Aviroop Pal",
-    handle: "avirooppal",
+    handle: "obhisaysavi",
     avatar: "/avatar.jpg",
     bio: "AI Engineer • Real-time multimodal AI systems, LLM eval & scalable backends.",
     location: "Kolkata, India (UTC +05:30)",

@@ -110,7 +110,7 @@ export function GithubGraph() {
 
   useEffect(() => {
     const fetchContributions = async () => {
-      const cacheKey = "github_contributions_avirooppal";
+      const cacheKey = "github_contributions_obhisaysavi";
       const cachedData =
         typeof window !== "undefined" ? localStorage.getItem(cacheKey) : null;
 
@@ -128,7 +128,7 @@ export function GithubGraph() {
 
       try {
         const response = await fetch(
-          "https://github-contributions-api.jogruber.de/v4/avirooppal?y=last"
+          "https://github-contributions-api.jogruber.de/v4/obhisaysavi?y=last"
         );
         if (!response.ok) throw new Error("Failed to fetch");
         const data: PublicApiResponse = await response.json();
@@ -258,7 +258,7 @@ export function GithubGraph() {
       </div>
 
       <p id="github-activity-summary" className="sr-only">
-        Calendar heatmap showing daily GitHub contribution counts for avirooppal
+        Calendar heatmap showing daily GitHub contribution counts for obhisaysavi
         over the last year.
       </p>
 

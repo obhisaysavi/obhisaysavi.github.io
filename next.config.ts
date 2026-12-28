@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "github.com",
         port: "",
-        pathname: "/avirooppal.png",
+        pathname: "/obhisaysavi.png",
         search: "",
       },
     ],

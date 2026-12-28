@@ -23,7 +23,7 @@ const doto = Doto({
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://avirooppal.github.io"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://obhisaysavi.github.io"
   ),
   title: "Aviroop Pal — AI Engineer",
   description:
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: "Aviroop Pal — AI Engineer",
     description:
       "AI Engineer designing and shipping real-time multimodal AI systems, LLM evaluation pipelines, and scalable backends.",
-    url: "https://avirooppal.github.io",
+    url: "https://obhisaysavi.github.io",
     siteName: "Aviroop Pal",
     type: "website",
     images: [

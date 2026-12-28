@@ -304,7 +304,7 @@ export default function ContactPage() {
             <div className="flex flex-wrap gap-1.5">
               <SocialHoverCard socialName="GitHub">
                 <a
-                  href="https://github.com/avirooppal"
+                  href="https://github.com/obhisaysavi"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-1.5 px-2.5 py-1.5 bg-zinc-100 dark:bg-zinc-800/40 hover:bg-zinc-200 dark:hover:bg-zinc-800 rounded-md text-[12px] font-medium text-zinc-600 dark:text-zinc-300 transition-colors border border-zinc-200/50 dark:border-zinc-700/50"
